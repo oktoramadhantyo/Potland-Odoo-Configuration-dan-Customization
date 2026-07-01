@@ -1,0 +1,11 @@
+*.log
+*.pyc
+__pycache__/
+
+.idea/
+.vscode/
+
+filestore/
+sessions/
+
+*.bak
