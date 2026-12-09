@@ -7,6 +7,11 @@ This repository contains the configuration files, documentation, and customizati
 The project was carried out as part of the ERP course at Universitas Pembangunan Nasional "Veteran" Jakarta. Its objective is to integrate Potland's business processes—including purchasing, inventory, manufacturing, sales, accounting, and business intelligence—into a single ERP platform. :contentReference[oaicite:1]{index=1}
 
 ---
+## 📸 Documentation Project 
+
+Link Drive: https://drive.google.com/file/d/1dNTvEdgbKEPM8Sjhu8NRFkYqJPodUzZA/view?usp=sharing
+
+---
 
 ## 🎯 Project Objectives
 
