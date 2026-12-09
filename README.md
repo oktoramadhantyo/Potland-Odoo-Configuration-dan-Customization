@@ -9,7 +9,7 @@ The project was carried out as part of the ERP course at Universitas Pembangunan
 ---
 ## 📸 Documentation Project 
 
-Project Documentation Link: https://drive.google.com/file/d/1dNTvEdgbKEPM8Sjhu8NRFkYqJPodUzZA/view?usp=sharing
+Project Report: https://drive.google.com/file/d/1dNTvEdgbKEPM8Sjhu8NRFkYqJPodUzZA/view?usp=sharing
 
 Project charter: https://docs.google.com/spreadsheets/d/1mdpelvzeHM85Jqn4n4QMdLof3H67qLjd/edit?usp=drive_link&ouid=109159420203975345389&rtpof=true&sd=true
 
